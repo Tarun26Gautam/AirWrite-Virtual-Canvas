@@ -14,4 +14,4 @@ AirWrite is a real-time computer vision application built using **Python** and *
 ## How to Run
 1. Clone the repository: `git clone https://github.com`
 2. Install dependencies: `pip install opencv-python numpy`
-3. Run the script: `python main.py` *(apni main file ka naam likhein)*
+3. Run the script: 'python airwrite.py'
